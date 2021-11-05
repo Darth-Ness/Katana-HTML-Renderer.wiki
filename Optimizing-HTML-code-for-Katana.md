@@ -18,7 +18,7 @@ For our example we will use the following file
 
 # Removing useless tags
 
-HTML tags should have a result. the tags <1DOCTYPE html>, <html>, <head>, and <body> do not do anything. So remove them. After this step our test file will look like this (Note: These do perform a action in other rendering engines).
+HTML tags should have a result. the tags ```<DOCTYPE html>, <html>, <head>, and <body>``` do not do anything. So remove them. After this step our test file will look like this (Note: These do perform a action in other rendering engines).
 
 ```
 <title>Test Page</tittle>
